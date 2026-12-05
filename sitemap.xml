@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<urlset
+		xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+			http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+	<!-- This is the sitemap for the free demo version. This is NOT a list of all pages that the paid version includes. The paid version has a larger sitemap. -->
+		
+		<url>
+			<loc>http://charlesrherring.com</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/our_treatment_approach.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/about_charles_herring.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/faqs.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/contact_us.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/about_spinal_manipulation.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/tools.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/office_policies.html</loc>
+		</url>
+		<url>
+			<loc>http://charlesrherring.com/downloads.html</loc>
+		</url>
+	</urlset>
